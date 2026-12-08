@@ -2,11 +2,9 @@ name: 🧪 CI Tests
 
 # Feature branches are tested through their PR (feature/* as base covers stacked PRs);
 # pushes only run on the long-lived branches, so a push to an open PR runs CI once.
+# Execucao somente manual (Actions > Run workflow) para nao gerar custo.
 on:
-  push:
-    branches: [main, develop]
-  pull_request:
-    branches: [main, develop, feature/*]
+  workflow_dispatch:
 
 permissions:
   contents: read

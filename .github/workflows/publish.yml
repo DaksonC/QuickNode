@@ -5,10 +5,10 @@ name: 🚀 Publish to NPM
 # so there is no long-lived token, and every version carries a provenance attestation
 # that links the tarball to this repository, commit and run.
 
+# Execucao somente manual (Actions > Run workflow) para nao gerar custo.
 on:
-  push:
-    tags:
-      - 'v*'
+  # Escolha a tag v* em "Use workflow from"; o job verify recusa qualquer outro ref.
+  workflow_dispatch:
 
 permissions:
   contents: read

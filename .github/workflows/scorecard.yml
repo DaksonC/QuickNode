@@ -5,12 +5,9 @@ name: 🛡️ OpenSSF Scorecard
 # from workflows with top-level env/defaults, workflow-level write permissions or
 # unapproved actions in this job, so keep the file this minimal.
 
+# Execucao somente manual (Actions > Run workflow) para nao gerar custo.
 on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: '23 6 * * 1'
-  branch_protection_rule:
+  workflow_dispatch:
 
 permissions: read-all
 
